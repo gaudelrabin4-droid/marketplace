@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.price-tag {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #198754;
+}
+
+.hero-box {
+    background: linear-gradient(135deg, #0d6efd, #4f8dfd);
+    color: white;
+    border-radius: 18px;
+    padding: 40px 30px;
+}
+
+.form-box {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-top.bg-secondary {
+    height: 220px;
+}
+
+.img-placeholder-large {
+    height: 400px;
+}
+
+.table {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer h5 {
+    font-weight: bold;
+}
+
+footer p,
+footer li,
+footer a {
+    font-size: 0.95rem;
+}
+
+input.form-control,
+select.form-select,
+textarea.form-control {
+    border-radius: 10px;
+}
+
+.container {
+    margin-bottom: 30px;
+}
